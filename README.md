@@ -1,10 +1,10 @@
-[![arckhe-curso-social-media — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-social-media/)
+[![arckhe-curso-social-media — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-social-media/guia/)
 
 # arckhe-curso-social-media — ARCKHÉ AI
 
 Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
-**URL:** https://linnoff88-dev.github.io/arckhe-curso-social-media/
+**URL:** https://linnoff88-dev.github.io/arckhe-curso-social-media/guia/
 
 ## Estrutura
 
@@ -19,7 +19,7 @@ Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
 ## Navegação
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-curso-social-media/)
+- [Página publicada](https://linnoff88-dev.github.io/arckhe-curso-social-media/guia/)
 - [Repositório](https://github.com/linnoff88-dev/arckhe-curso-social-media)
 
 ---
