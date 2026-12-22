@@ -1,27 +1,28 @@
-[![arckhe-curso-social-media — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-social-media/guia/)
-
 # arckhe-curso-social-media — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-curso-social-media](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-social-media/guia/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-curso-social-media/guia/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-curso-social-media/guia/](https://linnoff88-dev.github.io/arckhe-curso-social-media/guia/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `en/` | Conteúdo publicado |
-| `es/` | Conteúdo publicado |
-| `i18n/` | Conteúdo publicado |
-| `trilha1-spark/` | Conteúdo publicado |
-| `trilha2-autopilot/` | Conteúdo publicado |
-| `trilha3-voz-marca/` | Conteúdo publicado |
+- `en`
+- `es`
+- `guia`
+- `i18n`
+- `index.html`
+- `trilha1-spark`
+- `trilha2-autopilot`
+- `trilha3-voz-marca`
 
-## Navegação
+## Na mesma família (N13)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-curso-social-media/guia/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-curso-social-media)
+Outros projetos do núcleo **N13** — Educação ARCKHÉ (cursos temáticos avulsos):
+
+- [curso-monetizacao](https://linnoff88-dev.github.io/arckhe-curso-monetizacao/guia/)
+- [do-prompt-ao-papel](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel/guia/)
+- [curso-cinema-ia](https://linnoff88-dev.github.io/arckhe-curso-cinema-ia/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-curso-social-media](https://github.com/linnoff88-dev/arckhe-curso-social-media)
+ARCKHÉ AI · [arckhe-curso-social-media](https://github.com/linnoff88-dev/arckhe-curso-social-media)
